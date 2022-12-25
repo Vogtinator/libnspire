@@ -19,6 +19,7 @@
 #define NSP_NSPIRE_H
 
 #include "devinfo.h"
+#include "key.h"
 #include "dir.h"
 #include "error.h"
 #include "file.h"
