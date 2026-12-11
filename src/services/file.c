@@ -118,6 +118,8 @@ int nspire_file_read(nspire_handle_t *handle, const char *path,
 
 		if (size) {
 			size_t to_copy = len - 1;
+			if (to_copy > size)
+				to_copy = size;
 			memcpy(ptr, buffer + 1, to_copy);
 			size -= to_copy;
 
